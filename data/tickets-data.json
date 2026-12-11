@@ -1,0 +1,71 @@
+{
+  "configs": {
+    "1579922228630519831": {
+      "cargoStaffId": "1580683661194559711",
+      "cargosStaffIds": [
+        "1580683661194559711"
+      ],
+      "categoriaId": "1580634196232249618"
+    }
+  },
+  "guilds": {
+    "1579922228630519831": {
+      "contador": 2,
+      "avaliacoes": [
+        {
+          "ticketNumber": 2,
+          "ownerId": "1434402506506768476",
+          "category": "Facções e Corporações",
+          "rating": 5,
+          "comment": "",
+          "ratedAt": 1796939667505,
+          "claimedBy": "1434402506506768476",
+          "closedBy": "1434402506506768476"
+        }
+      ]
+    },
+    "1478064716688658666": {
+      "contador": 0,
+      "avaliacoes": []
+    }
+  },
+  "tickets": {
+    "1580699958695301272": {
+      "guildId": "1579922228630519831",
+      "ownerId": "1434402506506768476",
+      "number": 1,
+      "category": "denuncias",
+      "categoryTitle": "Denúncias",
+      "status": "closed",
+      "openedAt": 1796938638667,
+      "claimedBy": "1434402506506768476",
+      "lastNotifiedAt": 1796938660903,
+      "addedMembers": [],
+      "motivo": "sla parsa to com pinto doendo",
+      "claimedAt": 1796938645850,
+      "closedAt": 1796938687523,
+      "closedBy": "1434402506506768476",
+      "responsibleStaffId": "1434402506506768476"
+    },
+    "1580702935657091122": {
+      "guildId": "1579922228630519831",
+      "ownerId": "1434402506506768476",
+      "number": 2,
+      "category": "faccoes",
+      "categoryTitle": "Facções e Corporações",
+      "status": "closed",
+      "openedAt": 1796939348429,
+      "claimedBy": "1434402506506768476",
+      "lastNotifiedAt": 0,
+      "addedMembers": [],
+      "motivo": "slaaa",
+      "claimedAt": 1796939359483,
+      "closedAt": 1796939368852,
+      "closedBy": "1434402506506768476",
+      "responsibleStaffId": "1434402506506768476",
+      "rating": 5,
+      "ratingComment": "",
+      "ratedAt": 1796939667505
+    }
+  }
+}

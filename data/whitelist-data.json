@@ -1,0 +1,797 @@
+{
+  "config": {
+    "1579922228630519831": {
+      "canalStaff": "1580034908032733284",
+      "canalResultados": "1579943260212690944",
+      "cargoStaff": "1580035091768283346",
+      "cargoVerificado": "1579960544688079010"
+    }
+  },
+  "sessions": {
+    "1434402506506768476": {
+      "status": "aguardando_reacao",
+      "userId": "1434402506506768476",
+      "guildId": "1579922228630519831",
+      "channelId": "1580058144132833371",
+      "robloxId": "6069325674",
+      "startMessageId": "1580058159043584010",
+      "createdAt": 1796785621988
+    },
+    "1571241200290369654": {
+      "status": "aprovado",
+      "userId": "1571241200290369654",
+      "guildId": "1579922228630519831",
+      "channelId": "1580058450531196968",
+      "robloxId": "6069325674",
+      "startMessageId": "1580058473767501906",
+      "createdAt": 1796785696814,
+      "perguntas": [
+        {
+          "pergunta": "O que significa Roleplay?",
+          "opcoes": [
+            {
+              "texto": "Jogar livremente, sem interpretar um personagem ou respeitar regras.",
+              "correta": false
+            },
+            {
+              "texto": "Interpretar um personagem e simular situações da vida real dentro do jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Competir para conseguir o maior número de eliminações possível.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa RDM?",
+          "opcoes": [
+            {
+              "texto": "Prender um jogador após uma abordagem policial.",
+              "correta": false
+            },
+            {
+              "texto": "Participar de uma ação com motivo e desenvolvimento de RP.",
+              "correta": false
+            },
+            {
+              "texto": "Matar outro jogador sem um motivo válido dentro do Roleplay.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Guardo a informação e não aviso ninguém.",
+              "correta": false
+            },
+            {
+              "texto": "Aproveito o bug até que a equipe perceba e corrija.",
+              "correta": false
+            },
+            {
+              "texto": "Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "opcoes": [
+            {
+              "texto": "Registrar uma ocorrência para a equipe de moderação.",
+              "correta": false
+            },
+            {
+              "texto": "Desconectar do jogo somente depois de finalizar todas as ações.",
+              "correta": false
+            },
+            {
+              "texto": "Sair do jogo durante uma ação para evitar consequências, como perder itens ou morrer.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "opcoes": [
+            {
+              "texto": "Eliminar um adversário durante uma ação válida e já iniciada.",
+              "correta": false
+            },
+            {
+              "texto": "Matar um jogador no momento em que ele aparece ou nasce no jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Aguardar um jogador terminar de carregar antes de iniciar uma interação.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Entrego armas ou vantagens ao meu amigo discretamente.",
+              "correta": false
+            },
+            {
+              "texto": "Apresento a cidade e explico como participar do Roleplay, sempre respeitando as regras.",
+              "correta": true
+            },
+            {
+              "texto": "Uso meus poderes para causar confusão na cidade com ele.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "opcoes": [
+            {
+              "texto": "Faço o Roleplay de ferimentos e interpreto as consequências do acidente.",
+              "correta": true
+            },
+            {
+              "texto": "Ataco ou mato o policial apenas para evitar a prisão.",
+              "correta": false
+            },
+            {
+              "texto": "Saio correndo a pé como se o acidente não tivesse acontecido.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "opcoes": [
+            {
+              "texto": "Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+              "correta": true
+            },
+            {
+              "texto": "Bater acidentalmente em um veículo durante uma perseguição.",
+              "correta": false
+            },
+            {
+              "texto": "Utilizar um veículo apenas como meio de transporte.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "opcoes": [
+            {
+              "texto": "Interpretar corretamente o personagem durante uma situação.",
+              "correta": false
+            },
+            {
+              "texto": "Agir de forma contrária às regras e quebrar a interpretação na cidade.",
+              "correta": true
+            },
+            {
+              "texto": "Respeitar as regras e as decisões tomadas dentro do RP.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Gravo a situação, abro um ticket e denuncio à equipe, informando o nome do staff.",
+              "correta": true
+            },
+            {
+              "texto": "Ignoro o ocorrido e continuo meu Roleplay normalmente.",
+              "correta": false
+            },
+            {
+              "texto": "Discuto com o staff e vou embora sem registrar a situação.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "opcoes": [
+            {
+              "texto": "Matar um jogador de outra equipe durante uma ação autorizada.",
+              "correta": false
+            },
+            {
+              "texto": "Matar um integrante da própria equipe.",
+              "correta": true
+            },
+            {
+              "texto": "Ser eliminado por um integrante da equipe adversária.",
+              "correta": false
+            }
+          ]
+        }
+      ],
+      "respostas": [
+        {
+          "pergunta": "O que significa Roleplay?",
+          "resposta": "2️⃣ Interpretar um personagem e simular situações da vida real dentro do jogo.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa RDM?",
+          "resposta": "1️⃣ Prender um jogador após uma abordagem policial.",
+          "correta": false
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "resposta": "3️⃣ Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "resposta": "2️⃣ Desconectar do jogo somente depois de finalizar todas as ações.",
+          "correta": false
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "resposta": "1️⃣ Eliminar um adversário durante uma ação válida e já iniciada.",
+          "correta": false
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "resposta": "3️⃣ Uso meus poderes para causar confusão na cidade com ele.",
+          "correta": false
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "resposta": "2️⃣ Ataco ou mato o policial apenas para evitar a prisão.",
+          "correta": false
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "resposta": "1️⃣ Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "resposta": "3️⃣ Respeitar as regras e as decisões tomadas dentro do RP.",
+          "correta": false
+        },
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "resposta": "2️⃣ Ignoro o ocorrido e continuo meu Roleplay normalmente.",
+          "correta": false
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "resposta": "1️⃣ Matar um jogador de outra equipe durante uma ação autorizada.",
+          "correta": false
+        }
+      ],
+      "acertos": 3,
+      "historia": "C:\\Users\\cohab\\Whitelist-Roleplay>node src/index.js\n◇ injected env (3) from .env\nBot conectado como ・🤖｜WhisteList - Central Roleplay#4020\nComandos registrados com sucesso.\nC:\\Users\\cohab\\Whitelist-Roleplay>node src/index.js\n◇ injected env (3) from .env\nBot conectado como ・🤖｜WhisteList - Central Roleplay#4020\nComandos registrados com sucesso.",
+      "robloxNome": "ILikedThisGameLol",
+      "reviewMessageId": "1580058584409186378",
+      "decidedBy": "1434402506506768476",
+      "decidedAt": 1796785757338
+    },
+    "1505048372032045099": {
+      "status": "tempo_esgotado",
+      "userId": "1505048372032045099",
+      "guildId": "1579922228630519831",
+      "channelId": "1580059562831253576",
+      "robloxId": "10213104653",
+      "startMessageId": "1580059576076861663",
+      "createdAt": 1796785959737,
+      "perguntas": [
+        {
+          "pergunta": "O que significa RDM?",
+          "opcoes": [
+            {
+              "texto": "Prender um jogador após uma abordagem policial.",
+              "correta": false
+            },
+            {
+              "texto": "Participar de uma ação com motivo e desenvolvimento de RP.",
+              "correta": false
+            },
+            {
+              "texto": "Matar outro jogador sem um motivo válido dentro do Roleplay.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "opcoes": [
+            {
+              "texto": "Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+              "correta": true
+            },
+            {
+              "texto": "Utilizar um veículo apenas como meio de transporte.",
+              "correta": false
+            },
+            {
+              "texto": "Bater acidentalmente em um veículo durante uma perseguição.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "opcoes": [
+            {
+              "texto": "Aguardar um jogador terminar de carregar antes de iniciar uma interação.",
+              "correta": false
+            },
+            {
+              "texto": "Matar um jogador no momento em que ele aparece ou nasce no jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Eliminar um adversário durante uma ação válida e já iniciada.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Ignoro o ocorrido e continuo meu Roleplay normalmente.",
+              "correta": false
+            },
+            {
+              "texto": "Discuto com o staff e vou embora sem registrar a situação.",
+              "correta": false
+            },
+            {
+              "texto": "Gravo a situação, abro um ticket e denuncio à equipe, informando o nome do staff.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "opcoes": [
+            {
+              "texto": "Saio correndo a pé como se o acidente não tivesse acontecido.",
+              "correta": false
+            },
+            {
+              "texto": "Faço o Roleplay de ferimentos e interpreto as consequências do acidente.",
+              "correta": true
+            },
+            {
+              "texto": "Ataco ou mato o policial apenas para evitar a prisão.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "opcoes": [
+            {
+              "texto": "Matar um jogador de outra equipe durante uma ação autorizada.",
+              "correta": false
+            },
+            {
+              "texto": "Ser eliminado por um integrante da equipe adversária.",
+              "correta": false
+            },
+            {
+              "texto": "Matar um integrante da própria equipe.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Guardo a informação e não aviso ninguém.",
+              "correta": false
+            },
+            {
+              "texto": "Aproveito o bug até que a equipe perceba e corrija.",
+              "correta": false
+            },
+            {
+              "texto": "Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa Roleplay?",
+          "opcoes": [
+            {
+              "texto": "Jogar livremente, sem interpretar um personagem ou respeitar regras.",
+              "correta": false
+            },
+            {
+              "texto": "Interpretar um personagem e simular situações da vida real dentro do jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Competir para conseguir o maior número de eliminações possível.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "opcoes": [
+            {
+              "texto": "Desconectar do jogo somente depois de finalizar todas as ações.",
+              "correta": false
+            },
+            {
+              "texto": "Registrar uma ocorrência para a equipe de moderação.",
+              "correta": false
+            },
+            {
+              "texto": "Sair do jogo durante uma ação para evitar consequências, como perder itens ou morrer.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "opcoes": [
+            {
+              "texto": "Interpretar corretamente o personagem durante uma situação.",
+              "correta": false
+            },
+            {
+              "texto": "Agir de forma contrária às regras e quebrar a interpretação na cidade.",
+              "correta": true
+            },
+            {
+              "texto": "Respeitar as regras e as decisões tomadas dentro do RP.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Uso meus poderes para causar confusão na cidade com ele.",
+              "correta": false
+            },
+            {
+              "texto": "Entrego armas ou vantagens ao meu amigo discretamente.",
+              "correta": false
+            },
+            {
+              "texto": "Apresento a cidade e explico como participar do Roleplay, sempre respeitando as regras.",
+              "correta": true
+            }
+          ]
+        }
+      ],
+      "respostas": [
+        {
+          "pergunta": "O que significa RDM?",
+          "resposta": "3️⃣ Matar outro jogador sem um motivo válido dentro do Roleplay.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "resposta": "1️⃣ Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "resposta": "2️⃣ Matar um jogador no momento em que ele aparece ou nasce no jogo.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "resposta": "3️⃣ Gravo a situação, abro um ticket e denuncio à equipe, informando o nome do staff.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "resposta": "2️⃣ Faço o Roleplay de ferimentos e interpreto as consequências do acidente.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "resposta": "3️⃣ Matar um integrante da própria equipe.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "resposta": "3️⃣ Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa Roleplay?",
+          "resposta": "2️⃣ Interpretar um personagem e simular situações da vida real dentro do jogo.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "resposta": "3️⃣ Sair do jogo durante uma ação para evitar consequências, como perder itens ou morrer.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "resposta": "3️⃣ Respeitar as regras e as decisões tomadas dentro do RP.",
+          "correta": false
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "resposta": "1️⃣ Uso meus poderes para causar confusão na cidade com ele.",
+          "correta": false
+        }
+      ],
+      "acertos": 9
+    },
+    "1223569730741207144": {
+      "status": "aguardando_staff",
+      "userId": "1223569730741207144",
+      "guildId": "1579922228630519831",
+      "channelId": "1580071971213803570",
+      "robloxId": "2425887048",
+      "startMessageId": "1580071983474016309",
+      "createdAt": 1796788917790,
+      "perguntas": [
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Discuto com o staff e vou embora sem registrar a situação.",
+              "correta": false
+            },
+            {
+              "texto": "Ignoro o ocorrido e continuo meu Roleplay normalmente.",
+              "correta": false
+            },
+            {
+              "texto": "Gravo a situação, abro um ticket e denuncio à equipe, informando o nome do staff.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa RDM?",
+          "opcoes": [
+            {
+              "texto": "Matar outro jogador sem um motivo válido dentro do Roleplay.",
+              "correta": true
+            },
+            {
+              "texto": "Prender um jogador após uma abordagem policial.",
+              "correta": false
+            },
+            {
+              "texto": "Participar de uma ação com motivo e desenvolvimento de RP.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "opcoes": [
+            {
+              "texto": "Interpretar corretamente o personagem durante uma situação.",
+              "correta": false
+            },
+            {
+              "texto": "Respeitar as regras e as decisões tomadas dentro do RP.",
+              "correta": false
+            },
+            {
+              "texto": "Agir de forma contrária às regras e quebrar a interpretação na cidade.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "opcoes": [
+            {
+              "texto": "Matar um jogador no momento em que ele aparece ou nasce no jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Aguardar um jogador terminar de carregar antes de iniciar uma interação.",
+              "correta": false
+            },
+            {
+              "texto": "Eliminar um adversário durante uma ação válida e já iniciada.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "opcoes": [
+            {
+              "texto": "Registrar uma ocorrência para a equipe de moderação.",
+              "correta": false
+            },
+            {
+              "texto": "Desconectar do jogo somente depois de finalizar todas as ações.",
+              "correta": false
+            },
+            {
+              "texto": "Sair do jogo durante uma ação para evitar consequências, como perder itens ou morrer.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "opcoes": [
+            {
+              "texto": "Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+              "correta": true
+            },
+            {
+              "texto": "Bater acidentalmente em um veículo durante uma perseguição.",
+              "correta": false
+            },
+            {
+              "texto": "Utilizar um veículo apenas como meio de transporte.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Entrego armas ou vantagens ao meu amigo discretamente.",
+              "correta": false
+            },
+            {
+              "texto": "Uso meus poderes para causar confusão na cidade com ele.",
+              "correta": false
+            },
+            {
+              "texto": "Apresento a cidade e explico como participar do Roleplay, sempre respeitando as regras.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "opcoes": [
+            {
+              "texto": "Matar um jogador de outra equipe durante uma ação autorizada.",
+              "correta": false
+            },
+            {
+              "texto": "Matar um integrante da própria equipe.",
+              "correta": true
+            },
+            {
+              "texto": "Ser eliminado por um integrante da equipe adversária.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "O que significa Roleplay?",
+          "opcoes": [
+            {
+              "texto": "Competir para conseguir o maior número de eliminações possível.",
+              "correta": false
+            },
+            {
+              "texto": "Interpretar um personagem e simular situações da vida real dentro do jogo.",
+              "correta": true
+            },
+            {
+              "texto": "Jogar livremente, sem interpretar um personagem ou respeitar regras.",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "opcoes": [
+            {
+              "texto": "Ataco ou mato o policial apenas para evitar a prisão.",
+              "correta": false
+            },
+            {
+              "texto": "Saio correndo a pé como se o acidente não tivesse acontecido.",
+              "correta": false
+            },
+            {
+              "texto": "Faço o Roleplay de ferimentos e interpreto as consequências do acidente.",
+              "correta": true
+            }
+          ]
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "opcoes": [
+            {
+              "texto": "Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+              "correta": true
+            },
+            {
+              "texto": "Guardo a informação e não aviso ninguém.",
+              "correta": false
+            },
+            {
+              "texto": "Aproveito o bug até que a equipe perceba e corrija.",
+              "correta": false
+            }
+          ]
+        }
+      ],
+      "respostas": [
+        {
+          "pergunta": "Você presencia um staff abusando do poder, usando God para matar jogadores. O que faz?",
+          "resposta": "3️⃣ Gravo a situação, abro um ticket e denuncio à equipe, informando o nome do staff.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa RDM?",
+          "resposta": "1️⃣ Matar outro jogador sem um motivo válido dentro do Roleplay.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa Anti-RP?",
+          "resposta": "3️⃣ Agir de forma contrária às regras e quebrar a interpretação na cidade.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa SK (Spawn Kill)?",
+          "resposta": "1️⃣ Matar um jogador no momento em que ele aparece ou nasce no jogo.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa CL (Combat Logging)?",
+          "resposta": "3️⃣ Sair do jogo durante uma ação para evitar consequências, como perder itens ou morrer.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa VDM?",
+          "resposta": "1️⃣ Usar um veículo para atropelar ou matar intencionalmente outro jogador.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você é staff e encontra um amigo iniciante na cidade. O que faz?",
+          "resposta": "3️⃣ Apresento a cidade e explico como participar do Roleplay, sempre respeitando as regras.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa TK (Team Kill)?",
+          "resposta": "2️⃣ Matar um integrante da própria equipe.",
+          "correta": true
+        },
+        {
+          "pergunta": "O que significa Roleplay?",
+          "resposta": "2️⃣ Interpretar um personagem e simular situações da vida real dentro do jogo.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você está fugindo da polícia e seu veículo capota. Qual é sua reação?",
+          "resposta": "3️⃣ Faço o Roleplay de ferimentos e interpreto as consequências do acidente.",
+          "correta": true
+        },
+        {
+          "pergunta": "Você descobre um bug na cidade que pode trazer vantagens. O que faz?",
+          "resposta": "1️⃣ Informo o bug no canal destinado a reportar problemas, sem explorá-lo.",
+          "correta": true
+        }
+      ],
+      "acertos": 11,
+      "historia": "Nascido e criado na periferia, Lucas aprendeu cedo a se virar consertando motos na oficina do tio. Após perder a família em um acidente, ele decidiu mudar de cidade em busca de um recomeço honesto, mas as dívidas antigas e a falta de oportunidades o empurram cada vez mais para caminhos perigosos. Agora, ele precisa escolher entre manter seus princípios ou fazer o que for preciso para sobreviver.",
+      "robloxNome": "nico777sx",
+      "reviewMessageId": "1580073037058023455"
+    }
+  }
+}
